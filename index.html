@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Alberto Benni’s projects in applied machine learning, optimization, and high-performance computing.">
+  <meta name="theme-color" content="#f6f7f2">
+  <title>Alberto Benni — Projects</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="projects.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header shell">
+    <a class="monogram" href="#top" aria-label="Alberto Benni, home">ab.</a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="https://github.com/Albenni">GitHub</a>
+    </nav>
+  </header>
+
+  <main class="shell">
+    <section class="intro" aria-labelledby="name">
+      <h1 id="name">Alberto Benni</h1>
+      <p>I work on applied machine learning and optimization, with projects in language models, computer vision, and high-performance computing.</p>
+    </section>
+
+    <section class="projects" aria-labelledby="projects">
+      <h2 id="projects">Projects</h2>
+      <ul class="project-grid" id="project-list" role="list"></ul>
+      <p id="project-status" role="status"></p>
+      <noscript><p><a href="https://github.com/Albenni?tab=repositories">Browse the projects on GitHub</a></p></noscript>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <span>Alberto Benni</span>
+    <nav aria-label="Profiles">
+      <a href="https://github.com/Albenni">GitHub</a>
+      <a href="https://www.linkedin.com/in/alberto-benni/">LinkedIn</a>
+    </nav>
+  </footer>
+
+  <template id="project-template">
+    <li class="project">
+      <div>
+        <p class="project-meta"></p>
+        <h3><a class="project-link"></a></h3>
+      </div>
+      <figure class="project-figure" hidden>
+        <a class="figure-link"><img class="figure-image" alt="" loading="lazy" decoding="async"></a>
+        <figcaption>
+          <span></span>
+          <img class="figure-credit" alt="" hidden>
+        </figcaption>
+      </figure>
+      <p class="project-description"></p>
+    </li>
+  </template>
+</body>
+</html>

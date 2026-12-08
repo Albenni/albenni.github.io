@@ -1,0 +1,166 @@
+[
+  {
+    "repo": "Carbon-aware-HPC",
+    "published": true,
+    "title": "Carbon-aware HPC",
+    "topic": "Applied ML & optimization",
+    "year": 2026,
+    "description": "Forecast-driven HPC scheduling in Python. One policy saved 95.69 kg CO₂e (0.548%) against EASY backfilling across 23,560 simulated jobs.",
+    "figure": {
+      "src": "assets/hpc-emissions.png",
+      "width": 1080,
+      "height": 657,
+      "alt": "In the forecast-driven simulation, the benefit-rate policy saves 0.548% CO₂e at a mean wait of 37 minutes with a six-hour delay budget.",
+      "caption": "CO₂e saved and mean job wait in simulation"
+    }
+  },
+  {
+    "repo": "NLP-Project",
+    "path": "A1/Assignment1_2526.ipynb",
+    "published": true,
+    "title": "Sexism detection with RoBERTa",
+    "topic": "Natural language processing",
+    "year": 2026,
+    "description": "Compares embeddings, BiLSTMs, and fine-tuned RoBERTa for multiclass sexism detection.",
+    "figure": {
+      "src": "assets/roberta-learning-curves.png",
+      "width": 1134,
+      "height": 908,
+      "alt": "RoBERTa training loss falls over five epochs while validation loss rises after the second epoch.",
+      "caption": "RoBERTa training and validation loss"
+    }
+  },
+  {
+    "repo": "DL-Project",
+    "published": true,
+    "title": "Swirl correction",
+    "topic": "Deep learning",
+    "year": 2025,
+    "description": "Two compact U-Nets locate swirl distortions and repair the affected regions within a four-million-parameter budget.",
+    "figure": {
+      "src": "assets/swirl-reconstruction.png",
+      "width": 1990,
+      "height": 424,
+      "position": "right",
+      "alt": "The distorted flower image, true and predicted masks, reconstructed image, and clean reference shown side by side.",
+      "caption": "Reconstruction and reference · Photo by Pink Sherbet Photography (CC BY 2.0)"
+    }
+  },
+  {
+    "repo": "IPCV-Project",
+    "path": "assignment_module_one.ipynb",
+    "published": true,
+    "title": "Book detection with OpenCV",
+    "topic": "Computer vision",
+    "year": 2025,
+    "description": "Finds and counts copies of books in shelf photos using OpenCV feature matching and filters overlapping detections.",
+    "figure": {
+      "src": "assets/bookshelf-detections.png",
+      "width": 1073,
+      "height": 504,
+      "alt": "Two views of a bookshelf with book-spine detections. Non-maximum suppression removes overlapping duplicate boxes.",
+      "caption": "Before and after non-maximum suppression"
+    }
+  },
+  {
+    "repo": "thefffilo/PlaylistCreator",
+    "published": true,
+    "title": "PlaylistCreator",
+    "topic": "Applied LLMs · Team project",
+    "year": 2024,
+    "description": "A React and Python app that uses Mistral 7B to turn text prompts into Spotify playlists. A separate model classifies music genres from uploaded audio. I worked on the React interface and Spotify integration."
+  },
+  {
+    "repo": "SocialNetworkAnalysis",
+    "published": true,
+    "title": "Chance creation in Serie A",
+    "topic": "Football analytics",
+    "year": 2026,
+    "description": "A look at how Serie A teams create chances, using passing networks weighted by expected goals and expected threat.",
+    "figure": {
+      "src": "assets/napoli-network.png",
+      "width": 1024,
+      "height": 1024,
+      "alt": "Napoli’s passing network, with thicker lines marking connections that contributed more to chance creation.",
+      "caption": "Napoli’s chance-creation network · 2015–16",
+      "credit": {
+        "src": "assets/statsbomb.png",
+        "alt": "Data from StatsBomb"
+      }
+    }
+  },
+  {
+    "repo": "NLP-Project",
+    "path": "A2/Assignment2_2526.ipynb",
+    "published": true,
+    "title": "Zero- and few-shot sexism detection",
+    "topic": "Natural language processing",
+    "year": 2026,
+    "description": "Evaluates how zero- and few-shot prompts affect Mistral and TinyLlama on a five-label sexism detection task.",
+    "figure": {
+      "src": "assets/mistral-few-shot.png",
+      "width": 776,
+      "height": 624,
+      "alt": "Confusion matrix for the five classification labels in the few-shot Mistral 7B evaluation.",
+      "caption": "Few-shot Mistral 7B predictions"
+    }
+  },
+  {
+    "repo": "IPCV-Project",
+    "path": "assignment_module_two.ipynb",
+    "published": true,
+    "title": "Pet breed classification with PyTorch",
+    "topic": "Computer vision",
+    "year": 2025,
+    "description": "Trains a CNN and fine-tunes a pretrained model in PyTorch to recognize 37 cat and dog breeds.",
+    "figure": {
+      "src": "assets/pet-classifier-accuracy.png",
+      "width": 695,
+      "height": 470,
+      "alt": "Training and validation accuracy curves from fine-tuning a pet breed classifier.",
+      "caption": "Fine-tuning accuracy on Oxford-IIIT Pet"
+    }
+  },
+  {
+    "repo": "CDMO-Project",
+    "published": true,
+    "title": "Round-robin scheduling",
+    "topic": "Optimization",
+    "year": 2025,
+    "description": "Constraint programming, SAT, and mixed-integer programming compared on the problem of scheduling a sports tournament."
+  },
+  {
+    "repo": "FAIKR-Module3",
+    "path": "bayesian_network_CVD.ipynb",
+    "published": true,
+    "title": "Bayesian networks for heart disease",
+    "topic": "Probabilistic modeling",
+    "year": 2025,
+    "description": "An exploration of how lifestyle and health variables relate to reported heart disease, comparing hand-built and learned Bayesian networks."
+  },
+  {
+    "repo": "FAIKR-Module3",
+    "path": "project.ipynb",
+    "published": true,
+    "title": "Traffic incident severity",
+    "topic": "Probabilistic modeling",
+    "year": 2025,
+    "description": "Compares hand-built and learned Bayesian networks to study how weather, visibility, and road features relate to traffic incident severity."
+  },
+  {
+    "repo": "MaxPignatti/AltTablut",
+    "published": true,
+    "title": "AltTablut",
+    "topic": "Game-tree search · Team project",
+    "year": 2024,
+    "description": "A Java agent for the Tablut competition that uses iterative deepening, alpha–beta pruning, and move ordering. I worked on the search and the competition client."
+  },
+  {
+    "repo": "Squealer",
+    "published": true,
+    "title": "Squealer",
+    "topic": "Web development",
+    "year": 2024,
+    "description": "A social platform with a React app, an Angular dashboard for social media managers, and a moderation console in vanilla JavaScript."
+  }
+]
