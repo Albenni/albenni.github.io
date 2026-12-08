@@ -16,7 +16,7 @@
   },
   {
     "repo": "NLP-Project",
-    "path": "A1/Assignment1_2526.ipynb",
+    "path": "A1",
     "published": true,
     "title": "Sexism detection with RoBERTa",
     "topic": "Natural language processing",
@@ -48,7 +48,7 @@
   },
   {
     "repo": "IPCV-Project",
-    "path": "assignment_module_one.ipynb",
+    "path": "/",
     "published": true,
     "title": "Book detection with OpenCV",
     "topic": "Computer vision",
@@ -91,7 +91,7 @@
   },
   {
     "repo": "NLP-Project",
-    "path": "A2/Assignment2_2526.ipynb",
+    "path": "A2",
     "published": true,
     "title": "Zero- and few-shot sexism detection",
     "topic": "Natural language processing",
